@@ -342,7 +342,7 @@ public class Main {
     }
 
     public void shuffleDeck(){
-        for(int i = 0; i < deck.size(); i++){
+        for(int i = 0; i < deck.size(); ++i){
             int j = rand.nextInt(deck.size());
             Card currCard = deck.get(i);
             Card randCard = deck.get(j);
